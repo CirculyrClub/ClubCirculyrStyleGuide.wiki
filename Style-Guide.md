@@ -8,7 +8,7 @@ This document is a work-in-progress. When finished, following this style guide w
 	* Circulyr uses periods to indicate untranscribed syllables. Using them as punctuation is only allowed at the end of a paragraph, and only for a sentence that spans the paragraph break.
 	* Question marks and exclamation marks are to be used correctly, do not use them in the middle of a sentence. If the sentence continues on the next line, use only an enjambment mark on the prior line.
 	* Semicolon is a reserved character in Circulyr. Where a semicolon would be used in prose, use an em dash in markup. Do not use an em dash at the end of a line.
-* It goes without saying, do not publish markup containing typos. For the benefit of transcribers, a reference of common typos is given in [*Appendix A*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-A-Common-Typos).
+* It goes without saying, do not publish markup containing typos. For the benefit of transcribers, a reference of common typos is given in [*Appendix A*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-A:-Common-Typos).
 * Prefer British/Commonwealth English spelling in most cases.
 	* When an artist's name or that of an album or song appears in Circulyr markup or in a filename, use the artist's preferred spelling.
 	* When movements are named (in `[m:]` tags), use the name verbatim from the sheet music or other primary source.
