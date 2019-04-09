@@ -1,1 +1,2 @@
-"oh"/"O"
+These sets of words are sometimes conflated (see also [Commonly misspelled English words](https://en.wikipedia.org/wiki/Commonly_misspelled_English_words#Homophones), section *Homophones*, on the English Wikipedia):
+* "O" and "oh"
