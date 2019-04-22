@@ -27,6 +27,7 @@ This document is a work-in-progress. When finished, following this style guide w
 	* Miscellaneous spelling preferences:
 		* Prefer "whoa" over "woah"; and
 		* Prefer "'til" over "till" ("til" is incorrect).
+* For title case, capitalise the initial of all words but conjunctions, prepositions, and copulae, except when one of these is the first word.
 * Use exclamation marks conservatively.
 * Use words for vocalised numbers, do not use numerals except in metadata.
 * When a word is spelled out, use capitals and insert hyphens between each letter.
