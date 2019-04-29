@@ -29,6 +29,7 @@ This document is a work-in-progress. When finished, following this style guide w
 		* Prefer "'til" over "till" ("til" is incorrect).
 * For title case, capitalise the initial of all words but conjunctions and prepositions, except when one of these is the first word. Always capitalise copulae.
 * Use exclamation marks conservatively.
+* TODO a- abc def / abc, abc def / abc d-, abc def
 * Use words for vocalised numbers, do not use numerals except in metadata.
 * When a word is spelled out, use capitals and insert hyphens between each letter.
 * Paragraph breaks should reflect the song's temporal structure.
