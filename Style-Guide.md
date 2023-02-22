@@ -4,10 +4,12 @@ This document is a work-in-progress. When finished, following this style guide w
 
 - Use correct syntax.
 	- Circulyr has syntax for marking enjambment (`/`), do not over- or under-use it.
-	- Ending lines with commas is never allowed.
-	- Circulyr uses periods to indicate untranscribed syllables. Using them as punctuation is only allowed at the end of a paragraph, and only for a sentence that spans the paragraph break.
-	- Question marks and exclamation marks are to be used correctly, do not use them in the middle of a sentence. If the sentence continues on the next line, use only an enjambment mark on the prior line.
-	- Semicolon is a reserved character in Circulyr. Where a semicolon would be used in prose, use an em dash in markup. Do not use an em dash at the end of a line.
+	- Ending lines with commas is never allowed. However, compilers should treat them as content, so they're safe to use in proper nouns.
+	- Using periods is never allowed, except as part of the ellipsis (`...`), which is only allowed at the end of a paragraph where the sentence spans the paragraph break. However, compilers should treat them as content, so they're safe to use in proper nouns.
+	- Question marks are to be used correctly, do not use them in the middle of a sentence. If the sentence continues on the next line, use only an enjambment mark on the prior line. However, compilers should treat them as content, so they're safe to use in proper nouns.
+	- Exclamation marks should not be used at all. However, compilers should treat them as content, so they're safe to use in proper nouns.
+	- The semicolon is a reserved character in Circulyr. Where a semicolon would be used in prose, use an em dash in markup. Do not use an em dash at the end of a line (and you should probably not use an enjambment mark either). Replace semicolons in proper nouns with either ':' or '¦', if it functions as punctuation, or e.g. 'i' if it functions as a look-alike glyph.
+	- Ampersands indicate untranscribed syllables in Circulyr. However, compilers should treat them as content, so they're safe to use in proper nouns.
 - It goes without saying, do not publish markup containing typos. For the benefit of transcribers, a reference of common typos is given in [*Appendix A*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-A:-Common-Typos).
 - Prefer British/Commonwealth English spelling in most cases.
 	- When an artist's name or that of an album or song appears in Circulyr markup or in a filename, use the artist's preferred spelling.
@@ -15,25 +17,28 @@ This document is a work-in-progress. When finished, following this style guide w
 	- When a person's name appears in Circulyr markup, use their preferred spelling.
 	- When other proper nouns appear, use the predominant spelling in their place of origin.
 	- When writing in another language, in Circulyr markup or in a filename, do not romanise except optionally in translations (`[t:]`).
-	- Generally, do not use nonstandard or AAVE spelling, or use unnecessary contractions. Exceptions are given to the following words only, and only if they are pronounced as such. When one of these words has fewer syllables than its full form, the full form must not be used.
-		- "wanna" (want to),
-		- "gonna" (going to),
-		- "gotta" (got to),
-		- "ain't" (is not / are not),
-		- "'cause" (because),
-		- "'round" (around),
-		- "'em" (them), and
-		- "'til" (until), as below.
+	- Generally, do not use nonstandard or AAVE spelling, or use unnecessary contractions. Exceptions are given to the following words only, and only if they are pronounced as such. In this case you must use the contraction.
+		- `ain't` (monosyllabic "is not" / "are not")
+		- `'cause` (monosyllabic "because")
+		- `'em` (monosyllabic "them")
+		- `Imma` (disyllabic "I am going to"), as below
+		- `'round` (monosyllabic "around")
+		- `'til` (monosyllabic "until"), as below
+	- Never use these:
+		- `gonna` ("going to")
+		- `gotta` ("got to")
+		- `outta` ("out of")
+		- `wanna` ("want to")
+		- `ya` ("you")
 	- Miscellaneous spelling preferences:
-		- Prefer "whoa" over "woah"; and
-		- Prefer "'til" over "till" ("til" is incorrect).
-- For title case, capitalise the initial of all words but conjunctions and prepositions, except when one of these is the first word. Always capitalise copulae.
-- Use exclamation marks conservatively.
+		- Prefer `Imma` with the capital 'I' over other spellings
+		- Prefer `'til` over `till` (`til` is incorrect)
+		- Prefer `whoa` over `woah`
+- For title case (in English), do not capitalise conjunctions and prepositions except when they're the first word. Otherwise, always capitalise everything, including copulae. Title case is only for e.g. filenames; lyrics should never be in title case, with only the first word of each line being capitalised.
 - TODO a- abc def / abc, abc def / abc d-, abc def
 - TODO no line / [x2]
-- Use words for vocalised numbers, do not use numerals except in metadata.
-- When a word is spelled out, use capitals and insert hyphens between each letter.
+- Use words for vocalised numbers (`one point six one eight`, `six hundred sixty six`), do not use numerals except in metadata and proper nouns.
+- When a word is spelled out, use capitals and insert hyphens between each letter (`X-Y-Z`, `A-T-and-T`).
 - Paragraph breaks should reflect the song's temporal structure.
 - Do not indicate vocal breaks (`[b:]`) at the start or end of a song or movement.
-- A vocal break (`[b:]`) must be included between two movement headers (`[m:]`) where there would otherwise be no non-blank lines.
-	- When this occurs, the blank line following the movement header (`[m:]`) should be omitted.
+	- Sole exception: A vocal break (`[b:]`) must be included between two movement headers (`[m:]`) where there would otherwise be no non-blank lines. When this occurs, it should be placed immediately after the movement, with no blank line separating them.
