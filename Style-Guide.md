@@ -1,4 +1,4 @@
-This document is a work-in-progress. When finished, following this style guide will be recommended to all users of Circulyr and will be required for PRs to ClubCirculyr repos.
+This document is a work-in-progress. When finished, following this style guide will be recommended to all users of Circulyr and will be required for PRs to CirculyrClub repos.
 
 ---
 
