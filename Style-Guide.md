@@ -20,7 +20,7 @@ This document is a work-in-progress. When finished, following this style guide w
 	- When movements are named (in `[m:]` tags), use the name verbatim from the sheet music or other primary source.
 	- When other proper nouns appear, use the predominant spelling in their place of origin, which may not be the artist's preferred spelling.
 	- Never use [Reverential capitalisation](https://en.wikipedia.org/wiki/Reverential_capitalization#Capitalizing_pronouns) on pronouns used for the God of Abraham, even if it's obviously meant as devotional music. This is for the sake of consistency, as it's subjective in many cases ("stealth" Christian rock).
-	- If words are pronounced as contractions, i.e. with fewer syllables, you must use the contraction (if not listed, the most common spelling):
+	- If words are pronounced as contractions, i.e. with fewer syllables, you must use the contraction with the given spelling (if not listed, the most common spelling):
 		- `ain't` (monosyllabic "is not" / "are not")
 		- `'round` (monosyllabic "around")
 		- `'cause` (monosyllabic "because")
