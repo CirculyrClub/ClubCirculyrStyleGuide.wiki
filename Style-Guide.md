@@ -25,6 +25,7 @@ This document is a work-in-progress. When finished, following this style guide w
 	- If words are pronounced as contractions, i.e. with fewer syllables, you must use the contraction with the spelling given in [*Appendix B*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-B:-Contractions). Otherwise, don't use contractions.
 	- Miscellaneous spelling preferences:
 		- Prefer `'cause` over `'cos` or other spellings
+		- Prefer `I'd've` (with the capital 'I') over `I'd-a` or other spellings
 		- Prefer `Imma` (with the capital 'I') over `I'm'a` or other spellings
 		- Prefer `no-one` over `no one`
 		- Prefer `okay` over `OK`
