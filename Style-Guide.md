@@ -11,7 +11,8 @@ This document is a work-in-progress. When finished, following this style guide w
 	- The semicolon is a reserved character in Circulyr. Where a semicolon would be used in prose, use an em dash in markup. Do not use an em dash at the end of a line (and you should probably not use an enjambment mark either). Replace semicolons in proper nouns with either ':' or '¦', if it functions as punctuation, or e.g. 'i' if it functions as a look-alike glyph.
 	- In filenames, substitute ';' for the reserved '/'.
 	- Ampersands indicate untranscribed syllables in Circulyr. However, compilers should treat them as content, so they're safe to use in proper nouns.
-- It goes without saying, do not publish markup containing typos. For the benefit of transcribers, a reference of common typos is given in [*Appendix A*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-A:-Common-Typos).
+- It goes without saying, do not publish markup containing typos.
+	- For the benefit of transcribers, a reference of common typos in English is given in [*Appendix A*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-A:-Common-Typos).
 - For English, prefer British/Commonwealth spelling in most cases. Generally, do not use nonstandard or AAVE spelling, or use unnecessary contractions (more on contractions below).
 	- For title case, do not capitalise articles, conjunctions, and prepositions, unless they're the first word, or part of a phrasal verb (the [particle kind](https://en.wikipedia.org/wiki/English_phrasal_verbs#Verb_+_particle_(particle_verbs)) e.g. "Take On Me"). Otherwise, capitalise every word, including [copulae](https://en.wikipedia.org/wiki/Copula_(linguistics)).
 		- Title case is only for e.g. filenames; for lyrics, only the first word of each line (and first word in quotes) are capitalised.
