@@ -28,6 +28,7 @@ This document is a work-in-progress. When finished, following this style guide w
 		- `'til` (monosyllabic "until"), as below
 	- Never use these:
 		- `c'mon` (disyllabic "come on")
+		- `'cos` ("'cause")
 		- `gonna` (trisyllabic "going to")
 		- `gotta` ("got to")
 		- `outta` ("out of")
