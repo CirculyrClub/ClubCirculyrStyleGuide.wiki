@@ -21,26 +21,7 @@ This document is a work-in-progress. When finished, following this style guide w
 	- When movements are named (in `[m:]` tags), use the name verbatim from the sheet music or other primary source.
 	- When other proper nouns appear, use the predominant spelling in their place of origin, which may not be the artist's preferred spelling.
 	- Never use [Reverential capitalisation](https://en.wikipedia.org/wiki/Reverential_capitalization#Capitalizing_pronouns) on pronouns used for the God of Abraham, even if it's obviously meant as devotional music. This is for the sake of consistency, as it's subjective in many cases ("stealth" Christian rock).
-	- If words are pronounced as contractions, i.e. with fewer syllables, you must use the contraction with the given spelling (if not listed, the most common spelling):
-		- `ain't` (monosyllabic "is not" / "are not")
-		- `'round` (monosyllabic "around")
-		- `'cause` (monosyllabic "because")
-		- `gonna` (disyllabic "going to")
-		- `Imma` (disyllabic "I am going to"), as below
-		- `tryna` (disyllabic "trying to")
-		- `'til` (monosyllabic "until"), as below
-	- Otherwise, don't use contractions. Examples:
-		- `come on`, not `c'mon`
-		- `going to` (when trisyllabic), not `gonna`
-		- `got to`, not `gotta`
-		- `out of`, not `outta`
-		- `should've` or maybe `should have`, not `shoulda`
-		- `trying to` (when trisyllabic), not `tryna`
-		- `want to`, not `wanna`
-		- `you`, not `ya`
-		- Exceptions:
-			- If the fricative "th" of `them` is omitted, use `'em`, otherwise use `them`. If it's ambiguous (e.g. "with them"), you may use either.
-			- Don't contract "will" onto the previous word (e.g. `there'll` is disallowed), except pronouns (e.g. `you'll`, `it'll`) and `there'll`
+	- If words are pronounced as contractions, i.e. with fewer syllables, you must use the contraction with the spelling given in [*Appendix B*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-B:-Contractions). Otherwise, don't use contractions.
 	- Miscellaneous spelling preferences:
 		- Prefer `'cause` over `'cos` or other spellings
 		- Prefer `Imma` (with the capital 'I') over `I'm'a` or other spellings
@@ -48,7 +29,7 @@ This document is a work-in-progress. When finished, following this style guide w
 		- Prefer `okay` over `OK`
 		- Prefer `'til` over `till` (`til` is incorrect)
 		- Prefer `whoa` over `woah`
-		- Prefer e.g. `burned` (AmE) over `burnt` (BrE) unless the latter is needed to fit the rhyme scheme
+		- ~~Prefer e.g. `burned` (AmE) over `burnt` (BrE) unless the latter is needed to fit the rhyme scheme~~ not yet prescribed
 - When writing in another language, in Circulyr markup or in a filename, do not romanise except optionally in translations (`[t:]`).
 - TODO a- abc def / abc, abc def / abc d-, abc def
 - TODO no line / [x2]
