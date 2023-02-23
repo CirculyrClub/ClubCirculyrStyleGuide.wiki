@@ -20,6 +20,7 @@ This document is a work-in-progress. When finished, following this style guide w
 		- You should correct improper title case, unless mixed case is used for artistic effect.
 	- When movements are named (in `[m:]` tags), use the name verbatim from the sheet music or other primary source.
 	- When other proper nouns appear, use the predominant spelling in their place of origin, which may not be the artist's preferred spelling.
+		- If the artist uses an anglicised name that isn't used locally, use either the artist's preferred spelling, or the most common, which won't necessarily match the romanisation prescribed here.
 	- Never use [Reverential capitalisation](https://en.wikipedia.org/wiki/Reverential_capitalization#Capitalizing_pronouns) on pronouns used for the God of Abraham, even if it's obviously meant as devotional music. This is for the sake of consistency, as it's subjective in many cases ("stealth" Christian rock).
 	- If words are pronounced as contractions, i.e. with fewer syllables, you must use the contraction with the spelling given in [*Appendix B*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-B:-Contractions). Otherwise, don't use contractions.
 	- Miscellaneous spelling preferences:
@@ -29,8 +30,15 @@ This document is a work-in-progress. When finished, following this style guide w
 		- Prefer `okay` over `OK`
 		- Prefer `'til` over `till` (`til` is incorrect)
 		- Prefer `whoa` over `woah`
-		- ~~Prefer e.g. `burned` (AmE) over `burnt` (BrE) unless the latter is needed to fit the rhyme scheme~~ not yet prescribed
-- When writing in another language, in Circulyr markup or in a filename, do not romanise except optionally in translations (`[t:]`).
+		- ~~Prefer e.g. `burned` (AmE) over `burnt` (BrE) unless the latter is needed to fit the rhyme scheme~~ unsure about this one, thinking of s/unless the latter/when the former/
+- When transcribing a language which doesn't use the Latin script, do not romanise except optionally in translations (`[t:]`). This also applies to filenames. Your PC can handle Unicode, really.
+- When romanising:
+	- For Japanese, use modified Hepburn.
+		- "富士山の冠は美しい白です" → "fujisan no kammuri wa utsukushī shiro desu"
+		- It's come to my attention that this doesn't perfectly match either Wikipedia's description of modified Hepburn or it's description of traditional Hepburn.
+	- For Russian, use ISO 9:1995.
+	- For Ukrainian, use the Ukrainian national system (Resolution 55/2010, a.k.a. BGN/PCGN 2019).
+		- Note that unlike ISO 9:1995, this system is not reversible. It doesn't matter for these purposes as the romanisation is always accompanied by the original.
 - TODO a- abc def / abc, abc def / abc d-, abc def
 - TODO no line / [x2]
 - Use words for vocalised numbers (`one point six one eight`, `six hundred sixty six`), do not use numerals except in metadata and proper nouns.
