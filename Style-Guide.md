@@ -26,6 +26,7 @@ This document is a work-in-progress. When finished, following this style guide w
 		- `'round` (monosyllabic "around")
 		- `'til` (monosyllabic "until"), as below
 	- Never use these:
+		- `c'mon` (disyllabic "come on")
 		- `gonna` (trisyllabic "going to")
 		- `gotta` ("got to")
 		- `outta` ("out of")
