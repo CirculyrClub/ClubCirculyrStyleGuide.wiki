@@ -30,6 +30,7 @@ This document is a work-in-progress. When finished, following this style guide w
 		- `gonna` (trisyllabic "going to")
 		- `gotta` ("got to")
 		- `outta` ("out of")
+		- `shoulda` ("should've")
 		- `tryna` (disyllabic "trying to", and also not if trisyllabic)
 		- `wanna` ("want to")
 		- `ya` ("you")
