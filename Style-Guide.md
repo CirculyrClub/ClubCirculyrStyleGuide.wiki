@@ -12,44 +12,47 @@ This document is a work-in-progress. When finished, following this style guide w
 	- In filenames, substitute ';' for the reserved '/'.
 	- Ampersands indicate untranscribed syllables in Circulyr. However, compilers should treat them as content, so they're safe to use in proper nouns.
 - It goes without saying, do not publish markup containing typos. For the benefit of transcribers, a reference of common typos is given in [*Appendix A*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-A:-Common-Typos).
-- For English, prefer British/Commonwealth spelling in most cases.
-	- When an artist's name or that of an album or song appears in Circulyr markup or in a filename, use the artist's preferred spelling.
+- For English, prefer British/Commonwealth spelling in most cases. Generally, do not use nonstandard or AAVE spelling, or use unnecessary contractions (more on contractions below).
+	- For title case, do not capitalise articles, conjunctions, and prepositions, unless they're the first word, or part of a phrasal verb (the [particle kind](https://en.wikipedia.org/wiki/English_phrasal_verbs#Verb_+_particle_(particle_verbs)) e.g. "Take On Me"). Otherwise, capitalise every word, including [copulae](https://en.wikipedia.org/wiki/Copula_(linguistics)).
+		- Title case is only for e.g. filenames; for lyrics, only the first word of each line (and first word in quotes) are capitalised.
+	- When the name of an individual, artist, album, or song appears in Circulyr markup or in a filename, use the individual's/artist's preferred spelling.
+		- You should correct improper title case, unless mixed case is used for artistic effect.
 	- When movements are named (in `[m:]` tags), use the name verbatim from the sheet music or other primary source.
-	- When a person's name appears in Circulyr markup, use their preferred spelling.
-	- When other proper nouns appear, use the predominant spelling in their place of origin.
-	- When writing in another language, in Circulyr markup or in a filename, do not romanise except optionally in translations (`[t:]`).
+	- When other proper nouns appear, use the predominant spelling in their place of origin, which may not be the artist's preferred spelling.
 	- Never use [Reverential capitalisation](https://en.wikipedia.org/wiki/Reverential_capitalization#Capitalizing_pronouns) on pronouns used for the God of Abraham, even if it's obviously meant as devotional music. This is for the sake of consistency, as it's subjective in many cases ("stealth" Christian rock).
-	- Generally, do not use nonstandard or AAVE spelling, or use unnecessary contractions. Exceptions are given to the following words only, and only if they are pronounced as such. In this case you must use the contraction.
+	- If words are pronounced as contractions, i.e. with fewer syllables, you must use the contraction (if not listed, the most common spelling):
 		- `ain't` (monosyllabic "is not" / "are not")
+		- `'round` (monosyllabic "around")
 		- `'cause` (monosyllabic "because")
-		- `'em` (monosyllabic "them")
 		- `gonna` (disyllabic "going to")
 		- `Imma` (disyllabic "I am going to"), as below
-		- `'round` (monosyllabic "around")
+		- `tryna` (disyllabic "trying to")
 		- `'til` (monosyllabic "until"), as below
-	- Never use these:
-		- `c'mon` (disyllabic "come on")
-		- `'cos` ("'cause")
-		- `gonna` (trisyllabic "going to")
-		- `gotta` ("got to")
-		- `outta` ("out of")
-		- `shoulda` ("should've")
-		- `tryna` (disyllabic "trying to", and also not if trisyllabic)
-		- `wanna` ("want to")
-		- `ya` ("you")
+	- Otherwise, don't use contractions. Examples:
+		- `come on`, not `c'mon`
+		- `going to` (when trisyllabic), not `gonna`
+		- `got to`, not `gotta`
+		- `out of`, not `outta`
+		- `should've` or maybe `should have`, not `shoulda`
+		- `trying to` (when trisyllabic), not `tryna`
+		- `want to`, not `wanna`
+		- `you`, not `ya`
+		- Exceptions:
+			- If the fricative "th" of `them` is omitted, use `'em`, otherwise use `them`. If it's ambiguous (e.g. "with them"), you may use either.
+			- Don't contract "will" onto the previous word (e.g. `there'll` is disallowed), except pronouns (e.g. `you'll`, `it'll`) and `there'll`
 	- Miscellaneous spelling preferences:
-		- Prefer `burned` over `burnt`
-		- Prefer `Imma` with the capital 'I' over other spellings
+		- Prefer `'cause` over `'cos` or other spellings
+		- Prefer `Imma` (with the capital 'I') over `I'm'a` or other spellings
 		- Prefer `no-one` over `no one`
 		- Prefer `okay` over `OK`
 		- Prefer `'til` over `till` (`til` is incorrect)
 		- Prefer `whoa` over `woah`
-		- Don't contract "will" onto the previous word (e.g. `there'll` is disallowed), except pronouns (e.g. `you'll`, `it'll`) and `there'll`
-- For title case (in English), do not capitalise articles, conjunctions, and prepositions, unless they're the first word, or part of a phrasal verb (the [particle kind](https://en.wikipedia.org/wiki/English_phrasal_verbs#Verb_+_particle_(particle_verbs)) e.g. "Take On Me"). Otherwise, always capitalise everything, including copulae. Title case is only for e.g. filenames; lyrics should never be in title case, with only the first word of each line (and first word in quotes) being capitalised.
+		- Prefer e.g. `burned` (AmE) over `burnt` (BrE) unless the latter is needed to fit the rhyme scheme
+- When writing in another language, in Circulyr markup or in a filename, do not romanise except optionally in translations (`[t:]`).
 - TODO a- abc def / abc, abc def / abc d-, abc def
 - TODO no line / [x2]
 - Use words for vocalised numbers (`one point six one eight`, `six hundred sixty six`), do not use numerals except in metadata and proper nouns.
 - When a word is spelled out, use capitals and insert hyphens between each letter (`X-Y-Z`, `A-T-and-T`).
 - Paragraph breaks should reflect the song's temporal structure.
 - Do not indicate vocal breaks (`[b:]`) at the start or end of a song or movement.
-	- Sole exception: A vocal break (`[b:]`) must be included between two movement headers (`[m:]`) where there would otherwise be no non-blank lines. When this occurs, it should be placed immediately after the movement, with no blank line separating them.
+	- Sole exception: A vocal break (`[b:]`) should be included between two movement headers (`[m:]`) where there would otherwise be no non-blank lines. And when this occurs, it should be placed on the line immediately following the movement header.
