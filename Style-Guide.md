@@ -9,6 +9,7 @@ This document is a work-in-progress. When finished, following this style guide w
 	- Question marks are to be used correctly, do not use them in the middle of a sentence. If the sentence continues on the next line, use only an enjambment mark on the prior line. However, compilers should treat them as content, so they're safe to use in proper nouns.
 	- Exclamation marks should not be used at all. However, compilers should treat them as content, so they're safe to use in proper nouns.
 	- The semicolon is a reserved character in Circulyr. Where a semicolon would be used in prose, use an em dash in markup. Do not use an em dash at the end of a line (and you should probably not use an enjambment mark either). Replace semicolons in proper nouns with either ':' or '¦', if it functions as punctuation, or e.g. 'i' if it functions as a look-alike glyph.
+	- In filenames, substitute ';' for the reserved '/'.
 	- Ampersands indicate untranscribed syllables in Circulyr. However, compilers should treat them as content, so they're safe to use in proper nouns.
 - It goes without saying, do not publish markup containing typos. For the benefit of transcribers, a reference of common typos is given in [*Appendix A*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-A:-Common-Typos).
 - Prefer British/Commonwealth English spelling in most cases.
