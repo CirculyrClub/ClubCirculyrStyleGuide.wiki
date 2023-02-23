@@ -37,6 +37,7 @@ This document is a work-in-progress. When finished, following this style guide w
 		- `wanna` ("want to")
 		- `ya` ("you")
 	- Miscellaneous spelling preferences:
+		- Prefer `burned` over `burnt`
 		- Prefer `Imma` with the capital 'I' over other spellings
 		- Prefer `no-one` over `no one`
 		- Prefer `okay` over `OK`
