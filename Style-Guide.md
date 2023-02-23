@@ -38,8 +38,10 @@ This document is a work-in-progress. When finished, following this style guide w
 	- Miscellaneous spelling preferences:
 		- Prefer `Imma` with the capital 'I' over other spellings
 		- Prefer `no-one` over `no one`
+		- Prefer `okay` over `OK`
 		- Prefer `'til` over `till` (`til` is incorrect)
 		- Prefer `whoa` over `woah`
+		- Don't contract "will" onto the previous word (e.g. `there'll` is disallowed), except pronouns (e.g. `you'll`, `it'll`) and `there'll`
 - For title case (in English), do not capitalise articles, conjunctions, and prepositions, unless they're the first word, or part of a phrasal verb (the [particle kind](https://en.wikipedia.org/wiki/English_phrasal_verbs#Verb_+_particle_(particle_verbs)) e.g. "Take On Me"). Otherwise, always capitalise everything, including copulae. Title case is only for e.g. filenames; lyrics should never be in title case, with only the first word of each line being capitalised.
 - TODO a- abc def / abc, abc def / abc d-, abc def
 - TODO no line / [x2]
