@@ -16,9 +16,11 @@ This document is a work-in-progress. When finished, following this style guide w
 - For English, prefer British/Commonwealth spelling in most cases. Generally, do not use nonstandard or AAVE spelling, or use unnecessary contractions (more on contractions below).
 	- For title case, do not capitalise articles, conjunctions, and prepositions, unless they're the first word, or part of a phrasal verb (the [particle kind](https://en.wikipedia.org/wiki/English_phrasal_verbs#Verb_+_particle_(particle_verbs)) e.g. "Take On Me"). Otherwise, capitalise every word, including [copulae](https://en.wikipedia.org/wiki/Copula_(linguistics)).
 		- Title case is only for e.g. filenames; for lyrics, only the first word of each line (and first word in quotes) are capitalised.
-	- When the name of an individual, artist, album, or song appears in Circulyr markup or in a filename, use the individual's/artist's preferred spelling.
+	- When the name of an artist, album, or song appears in Circulyr markup or in a filename, use the artist's preferred spelling.
 		- You should correct improper title case, unless mIxeD Case (or ALL-CAPS or lapselock) is used for artistic effect.
+		- If an artist's wordmark uses letter-like shapes, check their website and socials for which Unicode look-alikes they use. If they chose one from an obscure block that few fonts cover, you may choose a different look-alike, or use the letter.
 	- When movements are named (in `[m:]` tags), use the name verbatim from the sheet music or other primary source.
+	- When an individual is referenced by name, use their preferred spelling.
 	- When other proper nouns appear, use the predominant spelling in their place of origin, which may not be the artist's preferred spelling.
 		- If the artist uses an anglicised name that isn't used locally, use either the artist's preferred spelling, or the most common, which won't necessarily match the romanisation prescribed here.
 	- Never use [Reverential capitalisation](https://en.wikipedia.org/wiki/Reverential_capitalization#Capitalizing_pronouns) on pronouns used for the God of Abraham, even if it's obviously meant as devotional music. This is for the sake of consistency, as it's subjective in many cases ("stealth" Christian rock).
