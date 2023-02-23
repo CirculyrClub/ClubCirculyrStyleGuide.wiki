@@ -50,7 +50,7 @@ If words are pronounced as contractions i.e. with fewer syllables than usual, yo
 - `you've` (monosyllabic "you have")
 - `they've` (monosyllabic "they have")
 
-- AAAAAAAAAAAAAAAAAAAAAA
+- [AAAAAAAAAAAAAAAAAAAAAA](https://en.wiktionary.org/w/index.php?title=Category:English_contractions)
 
 Otherwise, don't use contractions. Examples:
 - `'bout to`, not `'bouta`
