@@ -21,14 +21,15 @@ This document is a work-in-progress. When finished, following this style guide w
 		- `ain't` (monosyllabic "is not" / "are not")
 		- `'cause` (monosyllabic "because")
 		- `'em` (monosyllabic "them")
+		- `gonna` (disyllabic "going to")
 		- `Imma` (disyllabic "I am going to"), as below
 		- `'round` (monosyllabic "around")
 		- `'til` (monosyllabic "until"), as below
 	- Never use these:
-		- `gonna` ("going to")
+		- `gonna` (trisyllabic "going to")
 		- `gotta` ("got to")
 		- `outta` ("out of")
-		- `tryna` ("trying to", though the latter is trisyllabic in some dialects)
+		- `tryna` (disyllabic "trying to", and also not if trisyllabic)
 		- `wanna` ("want to")
 		- `ya` ("you")
 	- Miscellaneous spelling preferences:
