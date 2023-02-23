@@ -12,13 +12,13 @@ This document is a work-in-progress. When finished, following this style guide w
 	- In filenames, substitute ';' for the reserved '/'.
 	- Ampersands indicate untranscribed syllables in Circulyr. However, compilers should treat them as content, so they're safe to use in proper nouns.
 - It goes without saying, do not publish markup containing typos. For the benefit of transcribers, a reference of common typos is given in [*Appendix A*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-A:-Common-Typos).
-- Prefer British/Commonwealth English spelling in most cases.
+- For English, prefer British/Commonwealth spelling in most cases.
 	- When an artist's name or that of an album or song appears in Circulyr markup or in a filename, use the artist's preferred spelling.
 	- When movements are named (in `[m:]` tags), use the name verbatim from the sheet music or other primary source.
 	- When a person's name appears in Circulyr markup, use their preferred spelling.
 	- When other proper nouns appear, use the predominant spelling in their place of origin.
 	- When writing in another language, in Circulyr markup or in a filename, do not romanise except optionally in translations (`[t:]`).
-	- Never use [Reverential capitalisation](https://en.wikipedia.org/wiki/Reverential_capitalization#Capitalizing_pronouns) on pronouns used for the God of Abraham, even if it's obviously meant as devotional music. This is to be consistent, as it's subjective in many cases ("stealth" Christian rock).
+	- Never use [Reverential capitalisation](https://en.wikipedia.org/wiki/Reverential_capitalization#Capitalizing_pronouns) on pronouns used for the God of Abraham, even if it's obviously meant as devotional music. This is for the sake of consistency, as it's subjective in many cases ("stealth" Christian rock).
 	- Generally, do not use nonstandard or AAVE spelling, or use unnecessary contractions. Exceptions are given to the following words only, and only if they are pronounced as such. In this case you must use the contraction.
 		- `ain't` (monosyllabic "is not" / "are not")
 		- `'cause` (monosyllabic "because")
