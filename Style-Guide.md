@@ -28,7 +28,7 @@ This document is a work-in-progress. When finished, following this style guide w
 		- `gonna` ("going to")
 		- `gotta` ("got to")
 		- `outta` ("out of")
-		- `tryna` ("trying to")
+		- `tryna` ("trying to", though the latter is trisyllabic in some dialects)
 		- `wanna` ("want to")
 		- `ya` ("you")
 	- Miscellaneous spelling preferences:
