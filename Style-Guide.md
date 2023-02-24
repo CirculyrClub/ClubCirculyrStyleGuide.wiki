@@ -46,7 +46,7 @@ This document is a work-in-progress. When finished, following this style guide w
 - TODO a- abc def / abc, abc def / abc d-, abc def
 - TODO no line / [x2]
 - Use words for vocalised numbers (`one point six one eight`, `six hundred sixty six`), do not use numerals except in metadata and proper nouns.
-- When a word is spelled out, use capitals and insert hyphens between each letter (`X-Y-Z`, `A-T-and-T`).
+- When a word is spelled out, use capitals and insert hyphens between each letter (`X-Y-Z`, `A-T-and-T`). Don't do this for initialisms.
 - Paragraph breaks should reflect the song's temporal structure.
 - Do not indicate vocal breaks (`[b:]`) at the start or end of a song or movement.
 	- Sole exception: A break should be included between two movement headers (`[m:]`) where there would otherwise be no lyric lines. Also include this break in the final movement if it's empty. And when this occurs, it should be placed on the line immediately following the movement header.
