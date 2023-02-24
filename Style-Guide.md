@@ -34,6 +34,7 @@ This document is a work-in-progress. When finished, following this style guide w
 		- Prefer `'til` over `till` (`til` is incorrect)
 		- Prefer `whoa` over `woah`
 		- ~~Prefer e.g. `burned` (AmE) over `burnt` (BrE) unless the latter is needed to fit the rhyme scheme~~ unsure about this one, thinking of s/unless the latter/when the former/
+	- The above capitalisation, contraction, and spelling rules also override the artist's preferred spelling when the song name appears in lyrics (e.g. `Since you've been gone`, not `Since u been gone`).
 - When transcribing a language which doesn't use the Latin script, do not romanise except optionally in translations (`[t:]`). This also applies to filenames. Your PC can handle Unicode, really.
 - When romanising:
 	- For Japanese, use modified Hepburn.
