@@ -24,6 +24,7 @@ This document is a work-in-progress. When finished, following this style guide w
 	- When other proper nouns appear, use the predominant spelling in their place of origin, which may not be the artist's preferred spelling.
 		- If the artist uses an anglicised name that isn't used locally, use either the artist's preferred spelling, or the most common, which won't necessarily match the romanisation prescribed here.
 	- Never use [Reverential capitalisation](https://en.wikipedia.org/wiki/Reverential_capitalization#Capitalizing_pronouns) on pronouns used for the God of Abraham, even if it's obviously meant as devotional music. This is for the sake of consistency, as it's subjective in many cases ("stealth" Christian rock).
+	- On that note, only capitalise "christ", "devil", "god", "heaven", or "hell" when they refer to the Abrahamic theological concepts. If unsure, don't capitalise.
 	- If words are pronounced as contractions, i.e. with fewer syllables, you must use the contraction with the spelling given in [*Appendix B*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-B:-Contractions). Otherwise, don't use contractions.
 	- Miscellaneous spelling preferences:
 		- Prefer `'cause` over `'cos` or other spellings
