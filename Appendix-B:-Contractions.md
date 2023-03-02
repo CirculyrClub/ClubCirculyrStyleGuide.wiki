@@ -55,6 +55,7 @@ If words are pronounced as contractions i.e. with fewer syllables than usual, yo
 Otherwise, don't use contractions. Examples:
 - `'bout to`, not `'bouta`
 - `come on`, not `c'mon`
+- `doing`, not `doin'`
 - `going to` (when trisyllabic), not `gonna`
 - `got to`, not `gotta`
 - `out of`, not `outta`
