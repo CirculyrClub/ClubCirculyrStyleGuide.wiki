@@ -40,8 +40,9 @@ This document is a work-in-progress. When finished, following this style guide w
 - When romanising:
 	- For Japanese, use modified Hepburn.
 		- "富士山の冠は美しい白です" → "fujisan no kammuri wa utsukushī shiro desu"
-		- It's come to my attention that this doesn't perfectly match either Wikipedia's description of modified Hepburn or it's description of traditional Hepburn.
+		- It's come to my attention that this doesn't perfectly match either Wikipedia's description of modified Hepburn or it's description of traditional Hepburn. TODO write this up
 	- For Russian, use ISO 9:1995.
+	- For Standard Chinese (Mandarin), use Pinyin (ISO 7098).
 	- For Ukrainian, use the Ukrainian national system (Resolution 55/2010, a.k.a. BGN/PCGN 2019).
 		- Note that unlike ISO 9:1995, this system is not reversible. It doesn't matter for these purposes as the romanisation is always accompanied by the original.
 - TODO a- abc def / abc, abc def / abc d-, abc def
@@ -51,3 +52,4 @@ This document is a work-in-progress. When finished, following this style guide w
 - Paragraph breaks should reflect the song's temporal structure.
 - Do not indicate vocal breaks (`[b:]`) at the start or end of a song or movement.
 	- Sole exception: A break should be included between two movement headers (`[m:]`) where there would otherwise be no lyric lines. Also include this break in the final movement if it's empty. And when this occurs, it should be placed on the line immediately following the movement header.
+- You should not use comments (`[c:]`) in lyrics to define terms. Dictionaries serve that need, so by the Unix principle, lyrics should not try to fill that role. You *may* give brief definitions for terms invented by the artist or only used in their circles.
