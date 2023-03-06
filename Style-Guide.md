@@ -13,6 +13,8 @@ This document is a work-in-progress. When finished, following this style guide w
 	- Ampersands indicate untranscribed syllables in Circulyr. However, compilers should treat them as content, so they're safe to use in proper nouns.
 - It goes without saying, do not publish markup containing typos.
 	- For the benefit of transcribers, a reference of common typos in English is given in [*Appendix A*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-A:-Common-Typos).
+	- When the artist makes a grammatical mistake that can't be waved away with a simple "they misspoke" (if they say something is "comprised of" its parts, for example), then transcribe it as you hear it, not as what would be correct (in this case, "composed of").
+		- Explicit exception here for "lie" and "lay" and their conjugations. You may correct those because, as well as sounding similar, they're also commonly confused by native speakers.
 - For English, prefer British/Commonwealth spelling in most cases. Generally, do not use nonstandard or AAVE spelling, or use unnecessary contractions (more on contractions below).
 	- For title case, do not capitalise articles, conjunctions, and prepositions, unless they're the first word, or part of a phrasal verb (the [particle kind](https://en.wikipedia.org/wiki/English_phrasal_verbs#Verb_+_particle_(particle_verbs)) e.g. "Take On Me"). Otherwise, capitalise every word, including [copulae](https://en.wikipedia.org/wiki/Copula_(linguistics)). Don't capitalise after a hyphen in a hyphenated word, just the first letter.
 		- Title case is only for e.g. filenames; for lyrics, only the first word of each line (and first word in parens or quotes) are capitalised.
