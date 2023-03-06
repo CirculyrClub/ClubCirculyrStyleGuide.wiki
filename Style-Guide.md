@@ -52,4 +52,4 @@ This document is a work-in-progress. When finished, following this style guide w
 - Paragraph breaks should reflect the song's temporal structure.
 - Do not indicate vocal breaks (`[b:]`) at the start or end of a song or movement.
 	- Sole exception: A break should be included between two movement headers (`[m:]`) where there would otherwise be no lyric lines. Also include this break in the final movement if it's empty. And when this occurs, it should be placed on the line immediately following the movement header.
-- You should not use comments (`[c:]`) in lyrics to define terms. Dictionaries serve that need, so by the Unix principle, lyrics should not try to fill that role. You *may* give brief definitions for terms invented by the artist or only used in their circles.
+- You should not use comments (`[c:]`) in lyrics to define terms. Dictionaries serve that need, so by the Unix principle, lyrics should not try to fill that role. You *may* give brief definitions for terms invented by the artist or only used in their circles, and you *may* translate (`[t:]`) phrases borrowed from another language, typically Latin or French.
