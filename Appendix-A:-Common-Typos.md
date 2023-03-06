@@ -1,4 +1,11 @@
 These sets of words are sometimes conflated (see also [Commonly misspelled English words](https://en.wikipedia.org/wiki/Commonly_misspelled_English_words#Homophones), section *Homophones*, on the English Wikipedia):
 - "every day" (noun) and "everyday" (adjective)
+- "into" and "in to"
+	- You can "fall into" something or "fall in" something, but not "fall in to" something.
+	- You can "give in to" something, but not "give into" something.
 - "lie" and "lay" and their conjugations—artists often get these mixed up too
 - "O" and "oh"
+
+These have prescribed spellings though they're not technically typos:
+- Prefer "day-to-day" when used as an adjective, and "day to day" when used as an adverb
+- Prefer "'til" (contraction of "until") to "till"
