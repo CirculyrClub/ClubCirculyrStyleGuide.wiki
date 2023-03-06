@@ -15,7 +15,7 @@ This document is a work-in-progress. When finished, following this style guide w
 	- For the benefit of transcribers, a reference of common typos in English is given in [*Appendix A*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-A:-Common-Typos).
 - For English, prefer British/Commonwealth spelling in most cases. Generally, do not use nonstandard or AAVE spelling, or use unnecessary contractions (more on contractions below).
 	- For title case, do not capitalise articles, conjunctions, and prepositions, unless they're the first word, or part of a phrasal verb (the [particle kind](https://en.wikipedia.org/wiki/English_phrasal_verbs#Verb_+_particle_(particle_verbs)) e.g. "Take On Me"). Otherwise, capitalise every word, including [copulae](https://en.wikipedia.org/wiki/Copula_(linguistics)). Don't capitalise after a hyphen in a hyphenated word, just the first letter.
-		- Title case is only for e.g. filenames; for lyrics, only the first word of each line (and first word in quotes) are capitalised.
+		- Title case is only for e.g. filenames; for lyrics, only the first word of each line (and first word in parens or quotes) are capitalised.
 	- When the name of an artist, album, or song appears in Circulyr markup or in a filename, use the artist's preferred spelling.
 		- You should correct improper title case, unless mIxeD Case (or ALL-CAPS or lapselock) is used for artistic effect.
 		- If an artist's wordmark uses letter-like shapes, check their website and socials for which Unicode look-alikes they use. If they chose one from an obscure block that few fonts cover, you may choose a different look-alike, or use the letter.
