@@ -25,6 +25,7 @@ If words are pronounced as contractions i.e. with fewer syllables than usual, yo
 - `wasn't` (disyllabic "was not" when pronounced with a schwa)
 - `weren't` (monosyllabic "were not")
 - `won't` (monosyllabic "will not")
+- `y'see` (disyllabic "you see" when pronounced with a schwa)
 
 - `I'll` (monosyllabic "I will")
 - `he'll` (monosyllabic "he will")
