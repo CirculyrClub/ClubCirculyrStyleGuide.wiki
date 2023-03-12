@@ -32,7 +32,7 @@ This document is a work-in-progress. When finished, following this style guide w
 		- Prefer `'cause` over `'cos` or other spellings
 		- Prefer `I'd've` (with the capital 'I') over `I'd-a` or other spellings
 		- Prefer `Imma` (with the capital 'I') over `I'm'a` or other spellings
-		- Prefer `mama` to `momma`
+		- Prefer `mama` over `momma`
 		- Prefer `no-one` over `no one`
 		- Prefer `okay` over `OK`
 		- Prefer `'til` over `till` (`til` is incorrect)
