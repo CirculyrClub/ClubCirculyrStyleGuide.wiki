@@ -3,6 +3,7 @@ These sets of words are sometimes conflated (see also [Commonly misspelled Engli
 - `into` and `in to`
 	- You can "fall into" something or "fall in" something, but not "fall in to" something.
 	- You can "give in to" something, but not "give into" something.
+- `its` and `it's`
 - `lie` and `lay` and their conjugations—artists often get these mixed up too
 - `O` and `oh`
 
