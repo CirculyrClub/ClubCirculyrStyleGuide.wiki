@@ -9,5 +9,6 @@ These sets of words are sometimes conflated (see also [Commonly misspelled Engli
 
 These have prescribed spellings though they're not technically typos:
 - Prefer `day-to-day` when used as an adjective, and `day to day` when used as an adverb
+- Prefer `emcee` when used as a verb, and `MC` when used as a noun
 - Prefer `onto` over `on to` when both are correct, such as after "hold"
 - Prefer `'til` (contraction of "until") over `till`
