@@ -1,5 +1,6 @@
 If words are pronounced as contractions i.e. with fewer syllables than usual, you must use the contraction with the given spelling (if not listed, the most common spelling).
 - `tryna` (disyllabic "trying to")
+- `airplane` (disyllabic "aeroplane", disregarding AmE vs BrE)
 - `I'd've` (disyllabic "I would have")
 - `Imma` (disyllabic "I am going to")
 - `'bout` (monosyllabic "about")
@@ -54,6 +55,7 @@ If words are pronounced as contractions i.e. with fewer syllables than usual, yo
 - [AAAAAAAAAAAAAAAAAAAAAA](https://en.wiktionary.org/w/index.php?title=Category:English_contractions)
 
 Otherwise, don't use contractions. Examples:
+- `aeroplane` (when trisyllabic), not `airplane`
 - `'bout to`, not `'bouta`
 - `come on`, not `c'mon`
 - `doing`, not `doin'`
