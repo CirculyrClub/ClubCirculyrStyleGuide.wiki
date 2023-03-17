@@ -9,6 +9,7 @@ If words are pronounced as contractions i.e. with fewer syllables than usual, yo
 - `'til` (monosyllabic "until")
 - `'round` (monosyllabic "around")
 - `'cause` (monosyllabic "because")
+- `why're` (monosyllabic "why are")
 
 - `aren't` (monosyllabic "are not", or disyllabic "are not" when pronounced with a schwa)
 - `can't` (monosyllabic "can not")
