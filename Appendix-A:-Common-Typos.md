@@ -7,6 +7,9 @@ These sets of words are sometimes conflated (see also [Commonly misspelled Engli
 - `lie` and `lay` and their conjugations—artists often get these mixed up too
 - `O` and `oh`
 
+Also note:
+- `Internet` is a proper noun and must always be capitalised
+
 These have prescribed spellings though they're not technically typos:
 - Prefer `day-to-day` when used as an adjective, and `day to day` when used as an adverb
 - Prefer `emcee` when used as a verb, and `MC` when used as a noun
