@@ -8,7 +8,7 @@ These sets of words are sometimes conflated (see also [Commonly misspelled Engli
 - `O` and `oh`
 
 Also note:
-- `Internet` is a proper noun and must always be capitalised
+- `Internet` and `Universe` are proper nouns and should always be capitalised
 
 These have prescribed spellings though they're not technically typos:
 - Prefer `day-to-day` when used as an adjective, and `day to day` when used as an adverb
