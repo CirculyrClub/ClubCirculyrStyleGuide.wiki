@@ -9,7 +9,7 @@ This document is a work-in-progress. When finished, following this style guide w
 	- Question marks are to be used correctly, do not use them in the middle of a sentence. If the sentence continues on the next line, use only an enjambment mark on the prior line. However, compilers should treat them as content, so they're safe to use in proper nouns.
 	- Exclamation marks should not be used at all. However, compilers should treat them as content, so they're safe to use in proper nouns.
 	- The semicolon is a reserved character in Circulyr. Where a semicolon would be used in prose, use an em dash in markup. Do not use an em dash at the end of a line (and you should probably not use an enjambment mark either). Replace semicolons in proper nouns with either ':' or '¦', if it functions as punctuation, or e.g. 'i' if it functions as a look-alike glyph.
-	- In filenames, substitute ';' for the reserved '/'.
+	- In filenames, substitute in ';' for the reserved character '/'.
 	- Ampersands indicate untranscribed syllables in Circulyr. However, compilers should treat them as content, so they're safe to use in proper nouns.
 - It goes without saying, do not publish markup containing typos.
 	- For the benefit of transcribers, a reference of common typos in English is given in [*Appendix A*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-A:-Common-Typos).
@@ -17,6 +17,7 @@ This document is a work-in-progress. When finished, following this style guide w
 		- Explicit exception here for "lie" and "lay" and their conjugations. You may correct those because, as well as sounding similar, they're also commonly confused by native speakers.
 - For English, prefer British/Commonwealth spelling in most cases. Generally, do not use nonstandard or AAVE spelling, or use unnecessary contractions (more on contractions below).
 	- For title case e.g. in filenames, do not capitalise articles, conjunctions, and prepositions, unless they're the first word, or part of a phrasal verb (the [particle kind](https://en.wikipedia.org/wiki/English_phrasal_verbs#Verb_+_particle_(particle_verbs)) e.g. "Take On Me"). Otherwise, capitalise every word, including [copulae](https://en.wikipedia.org/wiki/Copula_(linguistics)). Don't capitalise after a hyphen in a hyphenated word, just the first letter.
+		- For identifiers in camelCase/PascalCase programming languages, you should ignore the below rule re: case used for artistic effect, and you may also capitalise the parts of a hyphenated word.
 	- In lyrics, capitalise proper nouns (see below), initialisms (see below), `I` and compounds like `I'm` (see below), and `O`. Also capitalise the first word on a line (parens and quotes should be considered separate lines for this purpose). Otherwise don't capitalise.
 	- Never use [Reverential capitalisation](https://en.wikipedia.org/wiki/Reverential_capitalization#Capitalizing_pronouns) on pronouns used for the God of Abraham, even if it's obviously meant as devotional music. This is for the sake of consistency, as it's subjective in many cases ("stealth" Christian rock).
 	- On that note, only capitalise `christ`, `devil`, `god`, `heaven`, `hell`, `lord`, `messiah`, or `purgatory` when they refer to the Abrahamic theological concepts. If unsure, don't capitalise.
