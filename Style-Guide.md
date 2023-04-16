@@ -37,6 +37,7 @@ This document is a work-in-progress. When finished, following this style guide w
 		- Prefer `mama` over `momma`
 		- Prefer `no-one` over `no one`
 		- Prefer `okay` over `OK`
+		- Prefer `publicly` over `publically`
 		- Prefer `'til` over `till` (`til` is incorrect)
 		- Prefer `whoa` over `woah`
 		- ~~Prefer e.g. `burned` (AmE) over `burnt` (BrE) unless the latter is needed to fit the rhyme scheme~~ unsure about this one, thinking of s/unless the latter/when the former/
