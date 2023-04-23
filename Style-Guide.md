@@ -11,6 +11,7 @@ This document is a work-in-progress. When finished, following this style guide w
 	- The semicolon is a reserved character in Circulyr. Where a semicolon would be used in prose, use an em dash in markup. Do not use an em dash at the end of a line (and you should probably not use an enjambment mark either). Replace semicolons in proper nouns with either ':' or '¦', if it functions as punctuation, or e.g. 'i' if it functions as a look-alike glyph.
 	- In filenames, substitute in ';' for the reserved character '/'.
 	- Ampersands indicate untranscribed syllables in Circulyr. However, compilers should treat them as content, so they're safe to use in proper nouns.
+	- In (English) prose, punctuation such as a comma should never follow a closing quotation mark. However, that rule is reversed in Circulyr; commas and em dashes must follow quotes, though question marks may be left inside, in which case a comma should not be used, and the next word should be the start of a new sentence.
 - It goes without saying, do not publish markup containing typos.
 	- For the benefit of transcribers, a reference of common typos in English is given in [*Appendix A*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-A:-Common-Typos).
 	- When the artist makes a grammatical mistake that can't be waved away with a simple "they misspoke" (for example, if they say something is "comprised of" its parts, or use "less" with a count noun), then transcribe it as you hear it, not as what would be correct (here, "composed of" or "fewer").
