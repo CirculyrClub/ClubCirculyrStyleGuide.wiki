@@ -38,6 +38,7 @@ This document is a work-in-progress. When finished, following this style guide w
 		- Prefer `mama` over `momma`
 		- Prefer `no-one` over `no one`
 		- Prefer `okay` over `OK`
+		- Prefer `oh so` over `oh-so`
 		- Prefer `publicly` over `publically`
 		- Prefer `'til` over `till` (`til` is incorrect)
 		- Prefer `whoa` over `woah`
