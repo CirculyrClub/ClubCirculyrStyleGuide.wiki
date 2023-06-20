@@ -31,6 +31,7 @@ This document is a work-in-progress. When finished, following this style guide w
 	- When an individual is referenced by name, use their preferred spelling.
 	- When other proper nouns appear, use the predominant spelling in their place of origin, which may not be the artist's preferred spelling.
 		- If the artist uses an anglicised name that isn't used locally, use either the artist's preferred spelling, or the most common, which won't necessarily match the romanisation prescribed here. Some examples:
+			- TODO these
 			- The country 日本 is usually given as "Japan" in English, .
 			- ~~The city 東京 is usually given as "Tokyo" in English, which is close enough to the name used locally, `Tōkyō`, so you should use the latter.~~ (The problem there being that the nativised `Tokyo` is 3 syllables, while `Tōkyō` is 2 syllables or 4 morae.)
 	- If words are pronounced as contractions, i.e. with fewer syllables, you must use the contraction with the spelling given in [*Appendix B*](https://github.com/CirculyrClub/ClubCirculyrStyleGuide/wiki/Appendix-B:-Contractions). Otherwise, don't use contractions.
